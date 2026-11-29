@@ -1,3 +1,6 @@
+یہ رہا اپ ڈیٹ کیا ہوا کوڈ جس میں آپ کا ڈاؤن لوڈ لنک شامل ہے۔ آپ اسے کاپی کریں اور ایڈیٹر میں پیسٹ کر کے کمٹ چینجز کر لیں۔
+
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -122,4 +125,115 @@
       color: #f8fafc;
       padding: 0.9rem 2rem;
       border-radius: 8px;
-      text-decoration:
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1rem;
+      border: 1px solid #334155;
+      transition: background 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: #334155;
+    }
+
+    /* Features Grid */
+    .features {
+      padding: 4rem 8% 6rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: #111827;
+      border: 1px solid #1e293b;
+      padding: 2rem;
+      border-radius: 12px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+
+    .card:hover {
+      border-color: #38bdf8;
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      font-size: 1.25rem;
+      margin-bottom: 0.75rem;
+      color: #f1f5f9;
+    }
+
+    .card p {
+      color: #94a3b8;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 2.5rem 8%;
+      border-top: 1px solid #1e293b;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.3rem;
+      }
+      nav {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">FlipForge</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">Welcome to FlipForge</div>
+    <h1>Turn Bold Ideas Into <span>Digital Reality</span></h1>
+    <p>A modern, high-performance platform crafted for creators, entrepreneurs, and innovators ready to stand out online.</p>
+    <div class="cta-group">
+      <a href="https://github.com/irfanpeshawaribrand/irfanpeshawaribrand.github.io/releases/download/v1.0/UPDATE.1.apk" class="btn-primary">Download App</a>
+      <a href="#contact" class="btn-secondary">Learn More</a>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="features-grid">
+      <div class="card">
+        <h3>⚡ Fast & Responsive</h3>
+        <p>Optimized for speed and seamless viewing across desktop, tablet, and mobile devices.</p>
+      </div>
+      <div class="card">
+        <h3>🎨 Modern Aesthetics</h3>
+        <p>Clean typography, sleek dark-mode styling, and structured layouts designed to impress.</p>
+      </div>
+      <div class="card">
+        <h3>🚀 Ready to Scale</h3>
+        <p>Built on clean, customizable HTML & CSS so you can easily add new sections anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p>&copy; 2026 FlipForge by IrfanPeshawariBrand. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+```
